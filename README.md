@@ -7,7 +7,7 @@
 
 ## 🎬 영상으로 다시 보기
 
-- **강의 영상 22분 · 전시물이 탐구가 된다** — 초·중·고 선생님을 위한 Sci-POP 수업 활용 사례 ▶ https://youtu.be/ETStAz-N9P4
+- **강의 영상 · 전시물에서 탐구로** — 국립과천과학관 Sci-POP 활용 사례발표 (초·중·고 선생님용) ▶ https://youtu.be/33AOV8M7bAM
 - 초등 · Sci-POP 힘과 운동 ▶ https://youtu.be/aN3y8Yktr54
 - 초등 · 힘과 움직임 강의 ▶ https://youtu.be/ltj84LUOMQk
 - 중등 · 전기와 에너지 강의 ▶ https://youtu.be/EOZEAAp46bY
