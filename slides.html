@@ -73,6 +73,7 @@ p.cap{font-size:36px;line-height:1.35;color:#3F5A57}
 body:hover #hud{opacity:.85}
 @media print{html,body{overflow:visible;background:#fff}#stage{position:static;transform:none!important}#stage>section{position:relative;visibility:visible;page-break-after:always}#notes,#hud{display:none}@page{size:1920px 1080px;margin:0}}
 .keybox{margin-top:auto;display:flex;align-items:baseline;gap:28px;background:#E6F4F1;border-left:12px solid #14B8A0;padding:22px 36px}.keybox b{font-size:40px;color:#0E8C7C;white-space:nowrap}.keybox p{font-size:48px;font-weight:700;color:#0B2B2A}.dark .keybox,.accent .keybox{background:rgba(95,211,192,0.14);border-left-color:#5FD3C0}.dark .keybox b,.accent .keybox b{color:#5FD3C0}.dark .keybox p,.accent .keybox p{color:#F2FBF9}
+.keybox .kbl{display:grid;column-gap:56px;row-gap:4px;flex:1}.keybox .kbl p{font-size:48px;line-height:1.4;font-weight:700}.keybox{padding:18px 36px!important}
 </style></head><body>
 <div id="stage">
 <section id="cover" class="dark" style="padding:0">
@@ -96,7 +97,7 @@ body:hover #hud{opacity:.85}
 <div class="card rise d1"><p class="num">05</p><h3>성과와 의의</h3></div>
 <div class="card rise d2"><p class="num">06</p><h3>제안과 향후 활용</h3></div>
 </div>
-<div class="keybox"><b>핵심</b><p>두 캠프의 운영 사례를 설계 → 수업 → 성과 → 제안 순서로</p></div>
+<div class="keybox"><b>핵심</b><div class="kbl" style="grid-template-columns:1fr 1fr "><p>중등 8.10 · 초등 8.13, 각 20명</p><p>Sci-POP 13종 무상임대</p><p>과학관 · 대학 · 지자체 협력</p><p>체험을 탐구로 바꾼 수업 설계</p></div></div>
 <div class="foot"><p>Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프</p><p>2</p></div>
 </section>
 
@@ -104,7 +105,7 @@ body:hover #hud{opacity:.85}
 <div class="topbar"><p><b>01</b>왜 Sci-POP인가</p></div>
 <h1 class="rise">전시물은 구경거리일까,<br>만지는 교과서일까?</h1>
 <p class="body lead rise d2" style="width:1400px">신기한 체험이 질문, 예측, 증거, 설명으로 이어지려면 무엇이 필요할까요?</p>
-<div class="keybox"><b>핵심</b><p>Sci-POP을 흥미 유발 교구가 아닌 탐구의 매개체로</p></div>
+<div class="keybox"><b>핵심</b><div class="kbl" style="grid-template-columns:1fr "><p>전시물 체험은 신기함에서 멈추기 쉽습니다</p><p>Sci-POP을 흥미 유발 교구가 아닌 탐구의 매개체로</p><p>체험을 질문, 예측, 증거, 설명으로 잇는 수업 설계</p><p>초등 20명, 중등 20명에게 적용한 사례</p></div></div>
 <div class="foot"><p>Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프</p><p>3</p></div>
 </section>
 
@@ -416,7 +417,7 @@ body:hover #hud{opacity:.85}
 <div class="card rise d2"><p class="num">03</p><h3>새로운 질문을<br>발견하는 곳</h3></div>
 </div>
 <p class="body lead rise d3" style="width:1500px">Sci-POP 경험은 과학관을 보는 렌즈가 됩니다.</p>
-<div class="keybox"><b>핵심</b><p>Sci-POP을 경험한 학생은 과학관을 능동적으로 보는 관람객이 됩니다</p></div>
+<div class="keybox"><b>핵심</b><div class="kbl" style="grid-template-columns:1fr "><p>Sci-POP을 경험한 학생은 과학관을 능동적으로 보는 관람객이 됩니다</p><p>다음 방문 때는 어떤 원리가 작동할지 질문을 들고 전시물을 봅니다</p></div></div>
 <div class="foot"><p>Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프</p><p>25</p></div>
 </section>
 
@@ -430,7 +431,7 @@ body:hover #hud{opacity:.85}
 <div class="card hl" style="flex:1"><p class="k" style="color:#F7FAFD">확장형</p><h3>임대 + 운송<br>+ 설치·회수</h3></div>
 </div>
 <p>실비는 희망 기관이 부담 → 소규모 학교도 참여 가능</p>
-<div class="keybox"><b>핵심</b><p>운반 업체 섭외, 설치, 전원·안전 확인까지 현장이 직접 맡았습니다</p></div>
+<div class="keybox"><b>핵심</b><div class="kbl" style="grid-template-columns:1fr "><p>운반 업체 섭외, 설치, 전원·안전 확인까지 현장이 직접 맡았습니다</p></div></div>
 <div class="foot"><p>Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프</p><p>26</p></div>
 </section>
 
@@ -453,7 +454,7 @@ body:hover #hud{opacity:.85}
 <div style="display:flex;gap:24px;align-items:baseline"><p class="num" style="width:80px">10</p><h3>운송·설치 지원 개선</h3></div>
 </div>
 </div>
-<div class="keybox"><b>핵심</b><p>Sci-POP을 일회성 체험이 아닌 학교 탐구학습 자원으로</p></div>
+<div class="keybox"><b>핵심</b><div class="kbl" style="grid-template-columns:1fr 1fr "><p>일회성 체험 → 학교 탐구학습 자원</p><p>교사 부담은 줄이고 참여는 넓게</p></div></div>
 <div class="foot"><p>Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프</p><p>27</p></div>
 </section>
 
