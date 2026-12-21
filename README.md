@@ -5,6 +5,15 @@
 - **바로 보기:** https://shinsaimdang.github.io/scipop/
 - **내려받기:** 위 주소에서 "파일로 내려받기"를 누르거나, 이 저장소의 `slides.html`을 내려받아 인터넷 창(크롬·엣지)으로 열어요.
 
+## 🎬 영상으로 다시 보기
+
+- **강의 영상 22분 · 전시물이 탐구가 된다** — 초·중·고 선생님을 위한 Sci-POP 수업 활용 사례 ▶ https://youtu.be/ETStAz-N9P4
+- 초등 · Sci-POP 힘과 운동 ▶ https://youtu.be/aN3y8Yktr54
+- 초등 · 힘과 움직임 강의 ▶ https://youtu.be/ltj84LUOMQk
+- 중등 · 전기와 에너지 강의 ▶ https://youtu.be/EOZEAAp46bY
+
+Sci-POP 활용 사례 · 서울대학교–시흥시 SEED캠프
+
 학생 얼굴은 흐리게 처리했어요.
 
 이성은 · 문의 aqua0202@snu.ac.kr
